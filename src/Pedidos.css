@@ -1,0 +1,59 @@
+.pedidos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pedido-resumo {
+  padding: 0 22px 22px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.pedido-total {
+  display: block;
+  margin-top: 18px;
+  color: #176b5b;
+  font-size: 24px;
+}
+
+.pedido-actions {
+  padding: 22px;
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.danger-button {
+  padding: 12px 18px;
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.danger-button:hover {
+  background: #fecaca;
+}
+
+.pedido-pendente {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.pedido-aguardando_pagamento {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.pedido-confirmado {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pedido-cancelado {
+  background: #fee2e2;
+  color: #991b1b;
+}

@@ -1,0 +1,103 @@
+
+# Sistema de Pedidos e Estoque — Frontend
+
+Interface web desenvolvida em React e TypeScript para gerenciamento de produtos, categorias, clientes, estoque, pedidos, pagamentos e relatórios.
+
+O frontend consome uma API REST desenvolvida em Java e Spring Boot, com persistência em Oracle Database.
+
+## Tecnologias
+
+- React
+- TypeScript
+- Vite
+- CSS
+- Fetch API
+- ESLint
+- Git e GitHub
+
+## Funcionalidades
+
+- Login e logout integrados ao Spring Security.
+- Controle de acesso por perfil de usuário.
+- Dashboard com informações reais da API.
+- Cadastro e gerenciamento de produtos.
+- Cadastro de categorias.
+- Controle de estoque e entrada de mercadorias.
+- Cadastro de clientes e gerenciamento de endereços.
+- Criação de pedidos e gerenciamento de itens.
+- Pagamentos simulados, aprovação, recusa e reembolso.
+- Relatórios administrativos com gráficos.
+- Layout responsivo.
+
+## Segurança
+
+A aplicação utiliza autenticação por sessão, proteção CSRF e controle de acesso baseado nos perfis ADMIN e OPERADOR.
+
+As permissões são verificadas pelo backend. O frontend adapta a interface de acordo com o perfil autenticado.
+
+## Backend
+
+O código da API está disponível em:
+
+https://github.com/VitorD423/sistema-pedidos-estoque-api
+
+## Como executar
+
+### Pré-requisitos
+
+- Node.js compatível com a versão do Vite utilizada.
+- npm.
+- Backend Spring Boot em execução na porta 8080.
+- Banco Oracle configurado conforme as instruções do backend.
+
+### Instalar dependências
+
+```powershell
+npm.cmd ci
+```
+
+### Iniciar o frontend
+
+```powershell
+npm.cmd run dev
+```
+
+Acesse:
+
+http://localhost:5173/
+
+Durante o desenvolvimento, o proxy do Vite encaminha as chamadas de /api para o backend em http://localhost:8080.
+
+### Gerar a build
+
+```powershell
+npm.cmd run build
+```
+
+### Verificar o código com ESLint
+
+```powershell
+npm.cmd run lint
+```
+
+## Validação
+
+- Compilação TypeScript aprovada.
+- Build Vite aprovada.
+- ESLint aprovado.
+- 107 testes automatizados aprovados no backend.
+- Fluxos principais validados manualmente pela interface.
+
+## Status do projeto
+
+Primeira versão funcional do sistema full stack.
+
+Projeto desenvolvido para fins educacionais e de portfólio. Os pagamentos são simulados. A configuração atual utiliza um ambiente local de desenvolvimento e ainda requer configurações específicas para implantação em produção.
+
+## Autor
+
+**Vitor Diego**
+
+Estudante de Análise e Desenvolvimento de Sistemas.
+
+GitHub: https://github.com/VitorD423

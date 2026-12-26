@@ -1,0 +1,128 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(
+    ellipse at top left,
+    #244c46,
+    #101e20 70%
+  );
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+  font-weight: 700;
+  color: #173b35;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: #176b5b;
+  color: white;
+  border-radius: 12px;
+}
+
+.login-card h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  color: #64748b;
+  margin: 0 0 28px;
+  font-size: 14px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-card label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  font-size: 14px;
+  color: #172b28;
+  background: #f8faf9;
+  border: 1px solid #d4dedb;
+  border-radius: 8px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #176b5b;
+  box-shadow: 0 0 0 3px #176b5b18;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 80px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #176b5b;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.login-button {
+  margin-top: 12px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #176b5b;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-button:hover {
+  background: #105447;
+}
+
+.message {
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px;
+  }
+}
