@@ -79,6 +79,14 @@ function App() {
     }
   }
 
+  function senhaAlterada() {
+    setLogin(usuario?.login ?? '')
+    setSenha('')
+    setMostrarSenha(false)
+    setUsuario(null)
+    setMensagem('Senha alterada com sucesso! Entre com a nova senha.')
+  }
+
   if (verificando) {
     return (
       <main className="login-page">
@@ -89,11 +97,12 @@ function App() {
     )
   }
 
-    if (usuario) {
+  if (usuario) {
     return (
       <Dashboard
         usuario={usuario}
         sair={sair}
+        aoAlterarSenha={senhaAlterada}
         carregando={carregando}
         mensagem={mensagem}
       />
