@@ -13,6 +13,7 @@ import Pedidos from './Pedidos'
 import type { Pedido } from './Pedidos'
 import Pagamentos from './Pagamento'
 import Relatorios from './Relatorio'
+import AlterarSenha from './AlterarSenha'
 import './Dashboard.css'
 
 type Pagina =
@@ -24,6 +25,7 @@ type Pagina =
   | 'pedidos'
   | 'pagamentos'
   | 'relatorios'
+  | 'senha'
 
 const paginas: {
   id: Pagina
@@ -38,6 +40,7 @@ const paginas: {
   { id: 'pedidos', titulo: 'Pedidos' },
   { id: 'pagamentos', titulo: 'Pagamentos' },
   { id: 'relatorios', titulo: 'Relatórios', apenasAdmin: true },
+  { id: 'senha', titulo: 'Alterar senha' },
 ]
 
 interface Dados {
@@ -52,6 +55,7 @@ interface Dados {
 interface Props {
   usuario: Usuario
   sair: () => Promise<void>
+  aoAlterarSenha: () => void
   carregando: boolean
   mensagem: string
 }
@@ -64,6 +68,7 @@ const moeda = new Intl.NumberFormat('pt-BR', {
 function Dashboard({
   usuario,
   sair,
+  aoAlterarSenha,
   carregando,
   mensagem,
 }: Props) {
@@ -175,23 +180,35 @@ function Dashboard({
             )}
           </div>
 
-          <button
-            className="refresh-button"
-            onClick={atualizar}
-            disabled={carregandoDados}
-          >
-            {carregandoDados ? 'Atualizando...' : 'Atualizar'}
-          </button>
+          {pagina !== 'senha' && (
+            <button
+              className="refresh-button"
+              onClick={atualizar}
+              disabled={carregandoDados}
+            >
+              {carregandoDados ? 'Atualizando...' : 'Atualizar'}
+            </button>
+          )}
         </header>
 
         {mensagem && <p role="alert">{mensagem}</p>}
-        {erro && <p className="dashboard-error">{erro}</p>}
+        {pagina !== 'senha' && erro && (
+          <p className="dashboard-error" role="alert">{erro}</p>
+        )}
 
-        {!dados && carregandoDados && (
+        {pagina === 'senha' && (
+          <AlterarSenha
+            login={usuario.login}
+            aoAlterarSenha={aoAlterarSenha}
+            aoCancelar={() => setPagina('inicio')}
+          />
+        )}
+
+        {pagina !== 'senha' && !dados && carregandoDados && (
           <p>Carregando dados...</p>
         )}
 
-        {dados && (
+        {pagina !== 'senha' && dados && (
           <>
             {pagina === 'inicio' && (
               <section className="stats-grid">

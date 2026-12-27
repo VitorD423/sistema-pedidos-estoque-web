@@ -18,6 +18,7 @@ O frontend consome uma API REST desenvolvida em Java e Spring Boot, com persist�
 ## Funcionalidades
 
 - Login e logout integrados ao Spring Security.
+- Alteração da própria senha pelo painel, disponível para ADMIN e OPERADOR, com novo login obrigatório após a alteração.
 - Controle de acesso por perfil de usuário.
 - Dashboard com informações reais da API.
 - Cadastro e gerenciamento de produtos.
@@ -85,8 +86,8 @@ npm.cmd run lint
 - Compilação TypeScript aprovada.
 - Build Vite aprovada.
 - ESLint aprovado.
-- 107 testes automatizados aprovados no backend.
-- Fluxos principais validados manualmente pela interface.
+- 116 testes automatizados aprovados no backend.
+- Fluxos principais e alteração de senha dos dois perfis validados manualmente pela interface.
 
 ## Status do projeto
 
