@@ -86,8 +86,8 @@ npm.cmd run lint
 - Compilação TypeScript aprovada.
 - Build Vite aprovada.
 - ESLint aprovado.
-- 107 testes automatizados aprovados no backend.
-- Fluxos principais validados manualmente pela interface.
+- 116 testes automatizados aprovados no backend.
+- Fluxos principais e alteração de senha dos dois perfis validados manualmente pela interface.
 
 ## Status do projeto
 
