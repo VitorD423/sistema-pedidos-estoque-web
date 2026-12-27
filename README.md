@@ -1,9 +1,16 @@
+# Pedidos & Estoque — Painel web
 
-# Sistema de Pedidos e Estoque — Frontend
+Painel em React e TypeScript para acompanhar uma venda desde a escolha dos produtos até a confirmação do pagamento. A tela de estoque distingue as unidades físicas, reservadas e disponíveis para que o operador saiba quanto ainda pode vender.
 
-Interface web desenvolvida em React e TypeScript para gerenciamento de produtos, categorias, clientes, estoque, pedidos, pagamentos e relatórios.
+![Visão geral do painel de demonstração com vendas confirmadas, pedidos e catálogo de produtos](docs/imagens/visao-geral.webp)
 
-O frontend consome uma API REST desenvolvida em Java e Spring Boot, com persistência em Oracle Database.
+### Um pedido na prática
+
+1. O operador seleciona o cliente, adiciona os produtos e confere o total. Cada item preserva o preço praticado no pedido.
+2. Ao finalizar, o pedido passa a **Aguardando pagamento**. Uma tentativa de pagamento simulada pode ser aprovada ou recusada.
+3. A aprovação confirma o pedido. Se o administrador reembolsar o pagamento, o pedido é cancelado e as unidades voltam ao estoque.
+
+[Conheça a API Java e seus 116 testes](https://github.com/VitorD423/sistema-pedidos-estoque-api) · [Execute o painel localmente](#como-executar)
 
 ## Tecnologias
 
